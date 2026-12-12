@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: nvkAyy.Hyler
+PackageVersion: 1.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: Hyler.exe
+    PortableCommandAlias: hyler
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/nvkAyy/Hyler/releases/download/v1.0.0/Hyler-v1.0.0-win64.zip
+    InstallerSha256: A97FC9B3D826FAE1D0F11A6AD68797823EDA167C7944D2BBE73FF0ABEDE0F46D
+ManifestType: installer
+ManifestVersion: 1.6.0

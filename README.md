@@ -2,6 +2,16 @@
 
 A lightweight, hardware-accelerated desktop video player for Windows built with **C++20**, **native Win32**, and **libmpv** (with `yt-dlp` stream support).
 
+## Download
+
+Download the latest release from [GitHub Releases (v1.0.0)](https://github.com/nvkAyy/Hyler/releases/tag/v1.0.0):
+
+- **Portable ZIP** (recommended): [Hyler-v1.0.0-win64.zip](https://github.com/nvkAyy/Hyler/releases/download/v1.0.0/Hyler-v1.0.0-win64.zip)
+  1. Extract the `.zip` to any folder.
+  2. Double-click `Hyler.exe` to launch.
+- **Standalone EXE**: [Hyler-Portable.exe](https://github.com/nvkAyy/Hyler/releases/download/v1.0.0/Hyler-Portable.exe)
+  - Double-click directly (extracts runtime dependencies to `%LOCALAPPDATA%\Hyler\app\` on first run).
+
 ## Features
 - Pure Win32 UI with pitch-black & neon-pink styling
 - Direct3D 11 (`gpu-context=d3d11`) hardware-accelerated playback via `libmpv`

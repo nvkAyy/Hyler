@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: nvkAyy.Hyler
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: nvkAyy
+PublisherUrl: https://github.com/nvkAyy
+PackageName: Hyler
+PackageUrl: https://github.com/nvkAyy/Hyler
+License: MIT
+ShortDescription: Lightweight hardware-accelerated Win32 desktop video player powered by libmpv and yt-dlp.
+Tags:
+  - video-player
+  - media-player
+  - mpv
+  - libmpv
+  - yt-dlp
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
