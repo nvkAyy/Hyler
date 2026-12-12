@@ -1,0 +1,5 @@
+101 ICON "../assets/icons/icon.ico"
+201 RCDATA "../bin/Hyler.exe"
+202 RCDATA "../bin/mpv.dll"
+203 RCDATA "../bin/yt-dlp.exe"
+204 RCDATA "../bin/yt-dlp.conf"
